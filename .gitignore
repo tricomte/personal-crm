@@ -1,0 +1,24 @@
+# Local secrets and private rules
+crm_private.json
+.env
+.env.*
+!.env.example
+
+# Personal data exports (never publish)
+cal_data_*.json
+crm_final_v2.json
+crm_suppressed.json
+gmail_*.json
+linkedin_data/
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

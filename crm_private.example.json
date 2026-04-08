@@ -1,0 +1,16 @@
+{
+  "_comment": "Copy to crm_private.json (gitignored) and fill in your values.",
+  "notion_database_id": "your-notion-database-uuid",
+  "data_dir": "/absolute/path/to/your/crm-data-folder",
+  "whatsapp_contacts_db": "/path/to/ContactsV2.sqlite",
+  "whatsapp_chat_db": "/path/to/ChatStorage.sqlite",
+  "owner_aliases": ["first", "nickname"],
+  "owner_full_names_to_skip": ["your full name", "first"],
+  "exclude_email_domains": ["yourcompany.com", "noreply.github.com"],
+  "family_name_fragments": ["smith"],
+  "professional_emails": ["demo-only@example.com"],
+  "pre_existing": ["old friend one"],
+  "pre_existing_override_keep": ["linkedin old but met recently"],
+  "additional_email_exclude_substrings": ["you@gmail.com"],
+  "gmail_context_display": "Gmail (you@example.com)"
+}

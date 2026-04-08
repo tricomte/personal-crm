@@ -1,0 +1,1 @@
+Add a product screenshot or GIF as docs/demo.png for the README image embed.
