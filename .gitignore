@@ -1,0 +1,10 @@
+# Everything personal stays on your machine
+crm_*.json
+!crm_private.example.json
+cal_data_*.json
+gmail_*.json
+linkedin_data/
+.env
+
+__pycache__/
+.DS_Store
